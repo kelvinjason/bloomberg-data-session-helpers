@@ -1,0 +1,14 @@
+blp:
+  session:
+    enabled: true
+    cookie-file: ${BLP_COOKIE_FILE:./blp_session_cookie.txt}
+    interval-ms: 1800000
+    initial-delay-ms: 10000
+    refresh-url: https://data.blpprofessional.com/eapweb/authState/refresh/
+    verify-url: https://data.blpprofessional.com/eapweb/authState/
+    context-url: https://data.blpprofessional.com/api/securities/autocomplete/context
+    suggestions-url: https://data.blpprofessional.com/api/securities/autocomplete/suggestions
+    agent-url: https://data.blpprofessional.com/api/ai/chatbot/a2a/
+    referer: https://data.blpprofessional.com/discover/securities
+    connect-timeout-seconds: 10
+    request-timeout-seconds: 20
